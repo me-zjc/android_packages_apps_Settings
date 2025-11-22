@@ -30,6 +30,7 @@
     <item msgid="6471579645890342891">"全部"</item>
   </string-array>
   <string-array name="screen_timeout_entries">
+    <item>"永不"</item>
     <item msgid="8386012403457852396">"15 秒"</item>
     <item msgid="4572123773028439079">"30 秒"</item>
     <item msgid="7016081293774377048">"1 分钟"</item>
