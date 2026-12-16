@@ -15,6 +15,8 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="custom_settings_title">自定义设置</string>
+    <string name="custom_settings_summary">启用充电自启</string>
     <string name="keyboard_extras_title">附加功能</string>
     <string name="advanced_keyboard_settings_title">高级设置</string>
     <string name="adb_enable_root">Root 身份的调试</string>

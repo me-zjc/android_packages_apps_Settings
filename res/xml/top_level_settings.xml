@@ -186,6 +186,19 @@
         settings:controller="com.android.settings.accounts.TopLevelAccountEntryPreferenceController"/>
 
     <com.android.settings.widget.HomepagePreference
+        android:icon="@drawable/ic_custom_settings"
+        android:key="top_level_custom_settings"
+        android:order="5"
+        android:title="@string/custom_settings_title"
+        android:summary="@string/custom_settings_summary"
+        settings:highlightableMenuKey="@string/menu_key_custom_settings">
+        <intent
+            android:action="org.lineageos.lineageparts.parts.custom_settings"
+            android:targetPackage="org.lineageos.lineageparts"
+            android:targetClass="org.lineageos.lineageparts.PartsActivity" />
+    </com.android.settings.widget.HomepagePreference>
+
+    <com.android.settings.widget.HomepagePreference
         android:fragment="com.android.settings.system.SystemDashboardFragment"
         android:icon="@drawable/ic_settings_system_dashboard_white"
         android:key="top_level_system"
