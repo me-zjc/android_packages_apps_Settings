@@ -17,7 +17,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Settings homepage -->
     <string name="custom_settings_title">Custom settings</string>
-    <string name="custom_settings_summary">Power on when plugged in</string>
+    <string name="custom_settings_summary">Power on when plugged in, turn off screen after startup</string>
 
     <!-- Private DNS -->
     <string name="private_dns_mode_cloudflare" translatable="false">Cloudflare DNS</string>
